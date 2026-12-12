@@ -1,0 +1,1 @@
+{"at":"2026-12-12T07:02:39.578303687Z","error":null,"sent":0,"failed":2,"results":[{"token":"\u2026KGg3iE","event":"2026-12-11|CVE-2026-140097|ORANGE","ok":false,"detail":"HTTP 404 UNREGISTERED"},{"token":"\u2026KGg3iE","event":"2026-12-12|INC:에어프레미아|ORANGE","ok":false,"detail":"HTTP 404 UNREGISTERED"}]}
